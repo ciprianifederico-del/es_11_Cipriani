@@ -11,10 +11,7 @@
             <input type='text'name='nome'>
         </label> <br> 
         <input type='submit'>
-    </form>"
-    
-    
-    
-    
+    </form>
+ 
 </body>
 </html>
