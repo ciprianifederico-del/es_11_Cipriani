@@ -1,5 +1,5 @@
 <?php
-function configDB ($message) {
+function configDB ($query) {
     $host = "localhost";
     $username = "root";
     $password = "";
@@ -14,10 +14,10 @@ function configDB ($message) {
                 PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
             ]
         );
-        echo "Connesso con successo";
+
     } catch (PDOException $e) {
         die("Connessione fallita: " . $e->getMessage());
     }
-    return ($pdo->exec($message));
+    return ($pdo->exec($query));
 }
 ?>

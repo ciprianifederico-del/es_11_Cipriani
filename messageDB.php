@@ -8,7 +8,7 @@
 <body>
     <?php
 
-require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/configDB.php';
 
     $nomeDB = $_POST["nome"];
     $query =  "create schema " . $nomeDB;
